@@ -2,17 +2,17 @@
    the team, chips, budget, free transfers and baseline below replace what's stored. Points log, transfers and price overrides are kept.
    `otherTeams` records the T1/T3 line-ups for reference; the tracker manages the main team (T2) only. */
 window.F1SEED = {
-  "version": "2026-11-27T12:00:00Z",
+  "version": "2026-12-04T12:00:00Z",
   "team": {
     "drivers": [
       "antonelli",
       "lawson",
       "alonso",
-      "gasly",
+      "bearman",
       "bortoleto"
     ],
     "constructors": [
-      "ferrari",
+      "red_bull",
       "mercedes"
     ],
     "boost": "antonelli",
@@ -22,16 +22,17 @@ window.F1SEED = {
     "nonegative": 15,
     "3x": 16,
     "limitless": 18,
-    "wildcard": 19
+    "wildcard": 19,
+    "autopilot": 22
   },
-  "budget": 122.8,
+  "budget": 124.5,
   "freeTransfers": 3,
   "baseline": {
-    "round": 21,
-    "date": "2026-11-27T12:00:00Z",
+    "round": 22,
+    "date": "2026-12-04T12:00:00Z",
     "points": 0,
     "rank": null,
-    "budget": 122.8,
+    "budget": 124.5,
     "free": 3
   },
   "otherTeams": [
